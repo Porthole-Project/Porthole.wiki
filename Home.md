@@ -1,4 +1,4 @@
-## Welcome to the Plex-Board wiki!
+## Welcome to the Porthole wiki!
 
 ### Installation Guides:
 
