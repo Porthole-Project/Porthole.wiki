@@ -1,3 +1,5 @@
+#### This section will not work until the new docker container is created, check out the [Github Project Page](https://github.com/Porthole-Project/Porthole/projects/1) for updates.
+
 ## Easy Docker Installation via Docker Toolbox
 
 Tested on Windows 10 x64 4/15/2017. Instructions should be similar for OSX users.
@@ -13,8 +15,6 @@ Tested on Windows 10 x64 4/15/2017. Instructions should be similar for OSX users
 
 
 ## Using Porthole on Docker via `Kitematic`
-
-### This section will not work until the new docker container is created, check out the [Github Project Page](https://github.com/Porthole-Project/Porthole/projects/1) for updates.
 
 1. Search for the container `porthole-project/porthole` and pull it down by clicking `CREATE`.
    This will download the container and start it up.
